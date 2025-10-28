@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "113182458463",
+    "project_id": "ecoadvisormobile",
+    "storage_bucket": "ecoadvisormobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113182458463:android:5126a362b52d133b7b51ea",
+        "android_client_info": {
+          "package_name": "com.example.eco_advisor_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6HnQCGMoGXm3CzR3qeMUVabis3aDq4LE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
